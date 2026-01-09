@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Outfit:wght@100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+#hero, #services, #our-work, #contact-us {
+  scroll-margin-top: 100px;
+}
+
+* {
+  font-family: "Manrope", sans-serif;
+  font-weight: 500;
+  cursor: none !important;
+}
+
+a, button, [role="button"] {
+  cursor: none !important;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black transition-colors duration-300;
+  }
+  .dark body {
+    @apply bg-gray-900 text-white;
+  }
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
